@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
+<title id="t">Süleyman Kılınç</title>
+<desc id="d">Software engineering student at Fırat University, Erasmus+ in Częstochowa from February 2027.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f4f7fc"/><stop offset="1" stop-color="#efeafd"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0891b2"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d0d7de"/></pattern>
+  <radialGradient id="g1"><stop offset="0" stop-color="#0891b2" stop-opacity=".35"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="1200" height="280" rx="18"/></clipPath>
+</defs>
+<style>
+  .name { font: 700 54px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; letter-spacing: -0.5px; }
+  .sub  { font: 400 21px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #57606a; }
+  .pill { font: 600 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
+  .tag  { font: 500 14px 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; fill: #57606a; }
+  .fade { opacity: 0; animation: up .9s ease-out forwards; }
+  .f2 { animation-delay: .25s; } .f3 { animation-delay: .5s; } .f4 { animation-delay: .75s; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .trace { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 3.2s ease-out .4s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .orb1 { animation: drift1 14s ease-in-out infinite alternate; }
+  .orb2 { animation: drift2 18s ease-in-out infinite alternate; }
+  @keyframes drift1 { to { transform: translate(-90px, 30px); } }
+  @keyframes drift2 { to { transform: translate(70px, -25px); } }
+  .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: 862px 61px; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .scan { animation: scan 6s linear infinite; }
+  @keyframes scan { from { transform: translateX(-200px); } to { transform: translateX(1400px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#dots)" opacity=".55"/>
+  <circle class="orb1" cx="980" cy="70" r="200" fill="url(#g1)"/>
+  <circle class="orb2" cx="760" cy="230" r="220" fill="url(#g2)"/>
+  <polyline class="trace" points="0,241.8 20,243.3 40,239.7 60,238.9 80,244.3 100,250.4 120,249.4 140,241.0 160,232.5 180,230.9 200,234.1 220,234.4 240,228.3 260,221.4 280,221.4 300,229.2 320,237.3 340,238.8 360,235.8 380,249.9 400,242.6 420,250.4 440,251.2 460,244.2 480,236.7 500,235.4 520,238.4 540,238.1 560,231.0 580,222.4 600,220.7 620,226.8 640,233.7 660,234.6 680,231.3 700,231.6 720,239.1 740,248.3 760,264.9 780,245.6 800,239.5 820,239.2 840,242.8 860,242.7 880,235.1 900,225.5 920,222.1 940,226.4 960,231.8 980,231.5 1000,227.3 1020,241.0 1040,234.5 1060,244.5 1080,248.5 1100,244.9 1120,240.4 1140,241.4 1160,246.3 1180,247.1 1200,239.9" fill="none" stroke="url(#acc)" stroke-width="2.5" stroke-linejoin="round" opacity=".9"/>
+  <rect class="scan" x="0" y="190" width="120" height="90" fill="url(#acc)" opacity=".06"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#acc)"/>
+</g>
+<text class="tag fade" x="64" y="64">// software engineer in the making</text>
+<text class="name fade f2" x="62" y="128">Süleyman Kılınç</text>
+<text class="sub fade f3" x="64" y="168">Software Engineering @ Fırat University · Erasmus+ Częstochowa, Feb 2027</text>
+<g class="fade f4">
+  <rect x="844" y="42" width="300" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/>
+  <circle class="pulse" cx="862" cy="61" r="6" fill="#1a7f37"/>
+  <text class="pill" x="878" y="66">Open to summer 2027 internships</text>
+</g>
+</svg>
