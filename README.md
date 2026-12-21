@@ -5,19 +5,6 @@
   </picture>
 </a>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-    <img alt="perfhub: predicting frame rates for 176 PC games / halcyon: a voice assistant that never leaves your PC / pinpoint-ui: click a UI element, get a prompt for your agent / paper-lantern: learning SQL by running a game studio" src="assets/typing-light.svg">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://suleymankilinc.com"><img src="https://img.shields.io/badge/website-suleymankilinc.com-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://suleymankilinc.com/blog"><img src="https://img.shields.io/badge/blog-experiments%20%26%20write--ups-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"></a>
-  <a href="https://perfhub.suleymankilinc.com"><img src="https://img.shields.io/badge/PerfHub-live-2ea44f?style=for-the-badge&logo=speedtest&logoColor=white" alt="PerfHub live"></a>
-</p>
-
 ## 👋 About me
 
 Software engineering student at Fırat University, Turkey. From February 2027 I
@@ -28,6 +15,13 @@ how wrong my first model was. Most of my READMEs have a section on what the
 numbers do *not* show.
 
 **Looking for:** a software engineering internship for summer 2027.
+Write to me at **[kilincsuleyman.dev@gmail.com](mailto:kilincsuleyman.dev@gmail.com)**.
+
+<p>
+  <a href="https://suleymankilinc.com"><img src="https://img.shields.io/badge/website-suleymankilinc.com-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://suleymankilinc.com/blog"><img src="https://img.shields.io/badge/blog-write--ups-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"></a>
+  <a href="https://perfhub.suleymankilinc.com"><img src="https://img.shields.io/badge/PerfHub-live-2ea44f?style=for-the-badge&logo=speedtest&logoColor=white" alt="PerfHub live"></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
@@ -77,6 +71,9 @@ you can interrupt it. First audio in 1.1 to 1.6 s on a laptop GPU.
 Click any element in your app and get a short, exact prompt for a coding agent:
 selector, styles and, in React, the source line. About 81% fewer tokens than
 pasting the page markup. Zero dependencies, open source.
+
+<a href="https://suleymankilinc.com/tools"><img src="assets/pinpoint-demo.gif" alt="Pinning the Export button in the live demo: the note goes in and a 237-token prompt with its selector, path and styles comes out" width="100%"></a>
+<sub>Recorded on the live demo at suleymankilinc.com/tools.</sub>
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/DOM-no_framework-555?style=flat-square" alt="No framework"> <img src="https://img.shields.io/badge/status-v0.1-orange?style=flat-square" alt="v0.1">
 
@@ -149,7 +146,7 @@ claims about AI and encryption. Every comparison has a control.
 
 | | |
 |---|---|
-| **Comfortable without assistance** | Python, Java, SQL and PostgreSQL basics, Git |
+| **Comfortable without assistance** | Java (the [Monopoly game](https://github.com/SuleymanKilincc/Java-Monopoly-Game) and the [hardware benchmark](https://github.com/SuleymanKilincc/Donanim-ve-Oyun-Benchmark-Hesaplamasi) console apps), Python, SQL and PostgreSQL basics, Git |
 | **Used in projects built with AI assistance** | TypeScript and React, FastAPI, Flask, Docker Compose, GitHub Actions, TensorFlow and Keras, local LLMs with Ollama |
 | **Learning now** | C# and .NET (WinForms, EF Core), relational design in PostgreSQL |
 | **Also** | Blender and Unity, graphic design |
