@@ -62,6 +62,9 @@ A fully local voice assistant in Turkish and English. It listens, thinks with a
 local model, uses tools and starts speaking before the answer is finished;
 you can interrupt it. First audio in 1.1 to 1.6 s on a laptop GPU.
 
+<a href="https://github.com/SuleymanKilincc/Halcyon"><img src="assets/halcyon-demo.gif" alt="Halcyon reads two files of a project, lists the two wrong sensor readings in a table, and asks before it saves them to a new file" width="100%"></a>
+<sub>Five moments of one conversation, with the model running on the laptop.</sub>
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/faster--whisper-412991?style=flat-square" alt="faster-whisper">
 
 </td>
