@@ -59,8 +59,8 @@ Estimates how fast a CPU, GPU and RAM combination runs each game in a catalogue
 of 176, checked against 948 recorded benchmark results. It runs in the browser,
 and [where it is wrong is written up](https://github.com/SuleymanKilincc/perfhub-ai/blob/main/CALIBRATION.md).
 
-<a href="https://perfhub.suleymankilinc.com"><img src="https://raw.githubusercontent.com/SuleymanKilincc/perfhub-ai/main/screenshots/results.png" alt="PerfHub results for a Ryzen 5 7600 with an RTX 4070" width="100%"></a>
-<sub>Live at perfhub.suleymankilinc.com.</sub>
+<a href="https://perfhub.suleymankilinc.com"><img src="assets/perfhub-demo.gif" alt="PerfHub shows the results for one PC, the detail of one game, then three graphics cards and two processors compared" width="100%"></a>
+<sub>Results, one game, three cards and two processors. Live at perfhub.suleymankilinc.com.</sub>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 
