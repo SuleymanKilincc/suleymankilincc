@@ -25,30 +25,27 @@ Write to me at **[kilincsuleyman.dev@gmail.com](mailto:kilincsuleyman.dev@gmail.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
-## ⭐ Featured: PerfHub
+## ⭐ Featured: Halcyon
 
-A web app that estimates how fast a given CPU, GPU and RAM combination runs
-each game in a catalogue of 176. The prediction runs in the browser; there is
-no server behind it.
+A fully local voice assistant in Turkish and English. You speak, it answers out
+loud, and speech recognition, the language model and the voice all run on your
+own machine.
 
-[![PerfHub results for a Ryzen 5 7600 with an RTX 4070](https://raw.githubusercontent.com/SuleymanKilincc/perfhub-ai/main/screenshots/results.png)](https://perfhub.suleymankilinc.com)
+<a href="https://github.com/SuleymanKilincc/Halcyon"><img src="assets/halcyon-demo.gif" alt="Halcyon reads two files of a project, lists the two wrong sensor readings in a table, and asks before it saves them to a new file" width="100%"></a>
+<sub>Five moments of one conversation, with the model running on the laptop.</sub>
 
-- **A model, not a lookup table.** It models frame time (the slower of the CPU
-  and the GPU sets the pace), with separate models for VRAM spill, ray tracing,
-  upscaling and frame generation, checked against 948 recorded benchmark results.
-- **Accuracy is published, including where it fails.** The fitted benchmarks,
-  the held-out sets and every known gap are written up in
-  [CALIBRATION.md](https://github.com/SuleymanKilincc/perfhub-ai/blob/main/CALIBRATION.md).
-- **Two implementations kept honest.** The engine exists in Python and
-  TypeScript, and a conformance test compares them on every push.
+- **Fast enough to talk to.** It starts speaking before the answer is finished
+  and you can interrupt it. First audio in 1.1 to 1.6 s on an RTX 4060 laptop GPU.
+- **Uses tools, and asks first.** It reads and searches your files and the web,
+  and shows a new file or an exact command before anything is changed.
+- **Measured, with a way to rerun it.** Latency, recognition quality and tool use
+  have benchmarks in the
+  [repository](https://github.com/SuleymanKilincc/Halcyon#measured-performance).
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/faster--whisper-412991?style=flat-square" alt="faster-whisper">
 </p>
 
 ## 🧩 Projects
@@ -57,15 +54,15 @@ no server behind it.
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ [Halcyon](https://github.com/SuleymanKilincc/Halcyon)
-A fully local voice assistant in Turkish and English. It listens, thinks with a
-local model, uses tools and starts speaking before the answer is finished;
-you can interrupt it. First audio in 1.1 to 1.6 s on a laptop GPU.
+### 📊 [PerfHub](https://github.com/SuleymanKilincc/perfhub-ai)
+Estimates how fast a CPU, GPU and RAM combination runs each game in a catalogue
+of 176, checked against 948 recorded benchmark results. It runs in the browser,
+and [where it is wrong is written up](https://github.com/SuleymanKilincc/perfhub-ai/blob/main/CALIBRATION.md).
 
-<a href="https://github.com/SuleymanKilincc/Halcyon"><img src="assets/halcyon-demo.gif" alt="Halcyon reads two files of a project, lists the two wrong sensor readings in a table, and asks before it saves them to a new file" width="100%"></a>
-<sub>Five moments of one conversation, with the model running on the laptop.</sub>
+<a href="https://perfhub.suleymankilinc.com"><img src="https://raw.githubusercontent.com/SuleymanKilincc/perfhub-ai/main/screenshots/results.png" alt="PerfHub results for a Ryzen 5 7600 with an RTX 4070" width="100%"></a>
+<sub>Live at perfhub.suleymankilinc.com.</sub>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/faster--whisper-412991?style=flat-square" alt="faster-whisper">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 
 </td>
 <td width="50%" valign="top">
