@@ -56,7 +56,7 @@ own machine.
 
 ### 📊 [PerfHub](https://github.com/SuleymanKilincc/perfhub-ai)
 Estimates how fast a CPU, GPU and RAM combination runs each game in a catalogue
-of 176, checked against 948 recorded benchmark results. It runs in the browser,
+of 176, checked against 994 recorded benchmark results. It runs in the browser,
 and [where it is wrong is written up](https://github.com/SuleymanKilincc/perfhub-ai/blob/main/CALIBRATION.md).
 
 <a href="https://perfhub.suleymankilinc.com"><img src="assets/perfhub-demo.gif" alt="PerfHub shows the results for one PC, the detail of one game, then three graphics cards and two processors compared" width="100%"></a>
